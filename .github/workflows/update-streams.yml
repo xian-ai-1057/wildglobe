@@ -41,6 +41,8 @@ jobs:
               echo 'No changes.'
               exit 0
             fi
+            # Never push a streams.json the site can't use (tests/streams.test.mjs, Node built-ins only).
+            node --test 'tests/*.test.mjs'
             {
               echo '```'
               cat changes.txt
