@@ -31,8 +31,12 @@ npm run dev
 | `npm run build` | 型別檢查並建置到 `dist/` |
 | `npm run lint` | 以 oxlint 檢查程式碼 |
 | `npm run format` | 以 Prettier 排版 |
+| `npm run format:check` | 只檢查排版，不改檔案 |
+| `npm test` | 檢查 `src/data/streams.json` 的格式（ID 不重複、欄位齊全、座標合理） |
 | `npm run check-streams` | 檢查清單中每個直播是否仍在播、可否嵌入 |
 | `npm run update-streams` | 把每個直播更新為該攝影機目前的直播（或離線時的最新錄影）；加 `-- --dry-run` 只預覽不寫入 |
+
+每個 PR 與推到 `main` 的 commit 都會由 [CI](.github/workflows/ci.yml) 跑 lint、排版檢查、`npm test` 與 `npm run build`。
 
 ## 新增直播 Adding a stream
 
