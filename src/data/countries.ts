@@ -9,6 +9,36 @@ import streamsJson from './streams.json';
 
 export const streams = streamsJson as Stream[];
 
+// scripts/update-streams.mjs commits new video IDs to main several times a day. Those commits don't redeploy the
+// site (see ignoreCommand in vercel.json), so the page reads the latest file from GitHub at startup and copies each
+// stream's youtube/status onto the bundled copy, which stays the fallback. Adding or removing a stream still needs a
+// deploy: only streams already in the bundle are updated.
+const LATEST_STREAMS_URL = 'https://raw.githubusercontent.com/xian-ai-1057/wildglobe/main/src/data/streams.json';
+const VIDEO_ID = /^[\w-]{11}$/;
+
+export async function refreshStreams(timeoutMs = 2000): Promise<void> {
+  let latest: unknown;
+  try {
+    const res = await fetch(LATEST_STREAMS_URL, { signal: AbortSignal.timeout(timeoutMs) });
+    if (!res.ok) return;
+    latest = await res.json();
+  } catch {
+    return;
+  }
+  if (!Array.isArray(latest)) return;
+  const byId = new Map(streams.map((s) => [s.id, s]));
+  for (const item of latest as Partial<Stream>[]) {
+    const stream = typeof item?.id === 'string' ? byId.get(item.id) : undefined;
+    const yt = item?.youtube;
+    if (!stream || !yt || yt.channelId !== stream.youtube.channelId) continue;
+    if (yt.videoId !== undefined && !(typeof yt.videoId === 'string' && VIDEO_ID.test(yt.videoId))) continue;
+    if (item.status !== undefined && item.status !== 'replay' && item.status !== 'offline') continue;
+    stream.youtube = { ...stream.youtube, videoId: yt.videoId };
+    if (item.status) stream.status = item.status;
+    else delete stream.status;
+  }
+}
+
 export interface Country {
   /** ISO alpha-2, or null for the few disputed areas without one */
   code: string | null;
