@@ -241,10 +241,11 @@
       "en": "Lions, elephants, giraffes"
     },
     "youtube": {
-      "videoId": "4CxsqZkwnt0",
+      "videoId": "cqkffG573t4",
       "channelId": "UCv7WvXfp-l07Z6IuComA36w"
     },
-    "source": "SBC-TV"
+    "source": "SBC-TV",
+    "status": "replay"
   },
   {
     "id": "boteti-river",
@@ -507,7 +508,7 @@
       "en": "Kangaroos, parrots, dingoes"
     },
     "youtube": {
-      "videoId": "uANRepZud6Q",
+      "videoId": "mnIeZ9c_gLw",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
     "source": "Watarrka Waterhole Wildlife"
@@ -526,7 +527,7 @@
       "en": "Garden birds, foxes, badgers"
     },
     "youtube": {
-      "videoId": "GAgDptjHYkk",
+      "videoId": "pcB9HtOkEtE",
       "channelId": "UCbk8aByq7psiAKx41MQTnzQ"
     },
     "source": "Scottish Wildlife Garden"
@@ -565,7 +566,7 @@
       "en": "Raccoons, deer, foxes"
     },
     "youtube": {
-      "videoId": "aI3Qo0M3eLc",
+      "videoId": "B6TjLaGIVFw",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
     "source": "Northwest Ontario Birds & Wildlife",
@@ -2189,10 +2190,9 @@
     },
     "youtube": {
       "channelId": "UCvSsoMntzP6z5-P0qaYQlDQ",
-      "videoId": "i_TtSaxUD2A"
+      "videoId": "Vkwvmnkp-WA"
     },
-    "source": "野鳥の巣箱カメラ",
-    "status": "replay"
+    "source": "野鳥の巣箱カメラ"
   },
   {
     "id": "north-devon-garden",
@@ -2288,7 +2288,8 @@
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
       "videoId": "rocHsUzPMT8"
     },
-    "source": "Luka&Animals"
+    "source": "Luka&Animals",
+    "status": "replay"
   },
   {
     "id": "norway-feeder",
