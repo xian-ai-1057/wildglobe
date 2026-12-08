@@ -243,7 +243,7 @@
       "en": "Lions, elephants, giraffes"
     },
     "youtube": {
-      "videoId": "LwCgzgx_ID8",
+      "videoId": "jnnXtbwPwWE",
       "channelId": "UCv7WvXfp-l07Z6IuComA36w"
     },
     "source": "SBC-TV"
@@ -509,7 +509,7 @@
       "en": "Kangaroos, parrots, dingoes"
     },
     "youtube": {
-      "videoId": "3jldAVIsgP4",
+      "videoId": "TG2QraWvNEM",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
     "source": "Watarrka Waterhole Wildlife"
@@ -528,7 +528,7 @@
       "en": "Garden birds, foxes, badgers"
     },
     "youtube": {
-      "videoId": "PDHT5OJmxjw",
+      "videoId": "ECi4f77Ou4g",
       "channelId": "UCbk8aByq7psiAKx41MQTnzQ"
     },
     "source": "Scottish Wildlife Garden"
@@ -567,11 +567,10 @@
       "en": "Raccoons, deer, foxes"
     },
     "youtube": {
-      "videoId": "_h0P4tDuPdg",
+      "videoId": "PXG-7hgmKAo",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
-    "source": "Northwest Ontario Birds & Wildlife",
-    "status": "replay"
+    "source": "Northwest Ontario Birds & Wildlife"
   },
   {
     "id": "brooks-falls-low",
@@ -2295,7 +2294,8 @@
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
       "videoId": "2loj_oOazcc"
     },
-    "source": "Luka&Animals"
+    "source": "Luka&Animals",
+    "status": "replay"
   },
   {
     "id": "norway-feeder",
@@ -2312,7 +2312,7 @@
     },
     "youtube": {
       "channelId": "UCe-Yiq2wTFd2oreza9Perjw",
-      "videoId": "8vy6I2lqTHU"
+      "videoId": "H1E1a9cZ6V0"
     },
     "source": "Nutty Feeder Cam",
     "status": "replay"
