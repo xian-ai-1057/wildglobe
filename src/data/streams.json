@@ -246,7 +246,8 @@
       "videoId": "CrtadunXVtM",
       "channelId": "UCv7WvXfp-l07Z6IuComA36w"
     },
-    "source": "SBC-TV"
+    "source": "SBC-TV",
+    "status": "replay"
   },
   {
     "id": "boteti-river",
@@ -510,7 +511,7 @@
       "en": "Kangaroos, parrots, dingoes"
     },
     "youtube": {
-      "videoId": "7eirZJolovM",
+      "videoId": "oaOcnRK9vJ8",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
     "source": "Watarrka Waterhole Wildlife"
@@ -529,7 +530,7 @@
       "en": "Garden birds, foxes, badgers"
     },
     "youtube": {
-      "videoId": "ECi4f77Ou4g",
+      "videoId": "vpviKfvSz7g",
       "channelId": "UCbk8aByq7psiAKx41MQTnzQ"
     },
     "source": "Scottish Wildlife Garden"
@@ -568,11 +569,10 @@
       "en": "Raccoons, deer, foxes"
     },
     "youtube": {
-      "videoId": "PXG-7hgmKAo",
+      "videoId": "3mh2u5xoV_k",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
-    "source": "Northwest Ontario Birds & Wildlife",
-    "status": "replay"
+    "source": "Northwest Ontario Birds & Wildlife"
   },
   {
     "id": "brooks-falls-low",
@@ -2199,7 +2199,8 @@
       "channelId": "UCvSsoMntzP6z5-P0qaYQlDQ",
       "videoId": "tItavDOLGig"
     },
-    "source": "野鳥の巣箱カメラ"
+    "source": "野鳥の巣箱カメラ",
+    "status": "replay"
   },
   {
     "id": "north-devon-garden",
@@ -2293,7 +2294,7 @@
     },
     "youtube": {
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
-      "videoId": "2loj_oOazcc"
+      "videoId": "7sX3Cvg27GY"
     },
     "source": "Luka&Animals",
     "status": "replay"
@@ -2313,7 +2314,7 @@
     },
     "youtube": {
       "channelId": "UCe-Yiq2wTFd2oreza9Perjw",
-      "videoId": "H1E1a9cZ6V0"
+      "videoId": "lxuKbZ1VXkY"
     },
     "source": "Nutty Feeder Cam",
     "status": "replay"
@@ -2333,7 +2334,7 @@
     },
     "youtube": {
       "channelId": "UCOq2OCN5tRi5ujvG6QjNaaw",
-      "videoId": "D0B5GBdzlb4"
+      "videoId": "Z8XqnVz3h8Q"
     },
     "source": "Garden Friends",
     "status": "replay"
