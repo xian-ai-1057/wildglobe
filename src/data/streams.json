@@ -511,7 +511,7 @@
       "en": "Kangaroos, parrots, dingoes"
     },
     "youtube": {
-      "videoId": "oaOcnRK9vJ8",
+      "videoId": "EY6i4k5qjaY",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
     "source": "Watarrka Waterhole Wildlife"
@@ -530,7 +530,7 @@
       "en": "Garden birds, foxes, badgers"
     },
     "youtube": {
-      "videoId": "vpviKfvSz7g",
+      "videoId": "m-nNk1-kO4k",
       "channelId": "UCbk8aByq7psiAKx41MQTnzQ"
     },
     "source": "Scottish Wildlife Garden"
@@ -572,7 +572,8 @@
       "videoId": "3mh2u5xoV_k",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
-    "source": "Northwest Ontario Birds & Wildlife"
+    "source": "Northwest Ontario Birds & Wildlife",
+    "status": "replay"
   },
   {
     "id": "brooks-falls-low",
@@ -1835,7 +1836,8 @@
       "videoId": "zL68biE6wAs",
       "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ"
     },
-    "source": "Monterey Bay Aquarium"
+    "source": "Monterey Bay Aquarium",
+    "status": "offline"
   },
   {
     "id": "mba-spider-crabs",
@@ -2197,7 +2199,7 @@
     },
     "youtube": {
       "channelId": "UCvSsoMntzP6z5-P0qaYQlDQ",
-      "videoId": "tItavDOLGig"
+      "videoId": "LOr1WijPf7M"
     },
     "source": "野鳥の巣箱カメラ",
     "status": "replay"
@@ -2216,7 +2218,7 @@
       "en": "Garden birds, hedgehogs"
     },
     "youtube": {
-      "videoId": "a7OtG8UbkLk",
+      "videoId": "vfipBondRuE",
       "channelId": "UCJG9CJzfVSnnZ5_RYb_9CZQ"
     },
     "source": "North Devon Birder"
@@ -2294,10 +2296,9 @@
     },
     "youtube": {
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
-      "videoId": "7sX3Cvg27GY"
+      "videoId": "2HKf2zfXma0"
     },
-    "source": "Luka&Animals",
-    "status": "replay"
+    "source": "Luka&Animals"
   },
   {
     "id": "norway-feeder",
