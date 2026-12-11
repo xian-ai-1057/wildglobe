@@ -243,11 +243,10 @@
       "en": "Lions, elephants, giraffes"
     },
     "youtube": {
-      "videoId": "CrtadunXVtM",
+      "videoId": "DxbRKHp4Vs8",
       "channelId": "UCv7WvXfp-l07Z6IuComA36w"
     },
-    "source": "SBC-TV",
-    "status": "replay"
+    "source": "SBC-TV"
   },
   {
     "id": "boteti-river",
@@ -511,7 +510,7 @@
       "en": "Kangaroos, parrots, dingoes"
     },
     "youtube": {
-      "videoId": "EY6i4k5qjaY",
+      "videoId": "_oimbPF28iU",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
     "source": "Watarrka Waterhole Wildlife"
@@ -530,7 +529,7 @@
       "en": "Garden birds, foxes, badgers"
     },
     "youtube": {
-      "videoId": "m-nNk1-kO4k",
+      "videoId": "SID4k2iF82Y",
       "channelId": "UCbk8aByq7psiAKx41MQTnzQ"
     },
     "source": "Scottish Wildlife Garden"
@@ -569,7 +568,7 @@
       "en": "Raccoons, deer, foxes"
     },
     "youtube": {
-      "videoId": "3mh2u5xoV_k",
+      "videoId": "H7J73CvFlHI",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
     "source": "Northwest Ontario Birds & Wildlife",
@@ -1836,8 +1835,7 @@
       "videoId": "zL68biE6wAs",
       "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ"
     },
-    "source": "Monterey Bay Aquarium",
-    "status": "offline"
+    "source": "Monterey Bay Aquarium"
   },
   {
     "id": "mba-spider-crabs",
@@ -2199,10 +2197,9 @@
     },
     "youtube": {
       "channelId": "UCvSsoMntzP6z5-P0qaYQlDQ",
-      "videoId": "LOr1WijPf7M"
+      "videoId": "XcbYHzp1jCc"
     },
-    "source": "野鳥の巣箱カメラ",
-    "status": "replay"
+    "source": "野鳥の巣箱カメラ"
   },
   {
     "id": "north-devon-garden",
@@ -2298,7 +2295,8 @@
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
       "videoId": "2HKf2zfXma0"
     },
-    "source": "Luka&Animals"
+    "source": "Luka&Animals",
+    "status": "replay"
   },
   {
     "id": "norway-feeder",
@@ -2315,7 +2313,7 @@
     },
     "youtube": {
       "channelId": "UCe-Yiq2wTFd2oreza9Perjw",
-      "videoId": "lxuKbZ1VXkY"
+      "videoId": "ZeyJdne9gWA"
     },
     "source": "Nutty Feeder Cam",
     "status": "replay"
