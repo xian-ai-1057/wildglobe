@@ -243,10 +243,11 @@
       "en": "Lions, elephants, giraffes"
     },
     "youtube": {
-      "videoId": "b0zn9n5yWuA",
+      "videoId": "G4cSjSMndPU",
       "channelId": "UCv7WvXfp-l07Z6IuComA36w"
     },
-    "source": "SBC-TV"
+    "source": "SBC-TV",
+    "status": "replay"
   },
   {
     "id": "boteti-river",
@@ -509,7 +510,7 @@
       "en": "Kangaroos, parrots, dingoes"
     },
     "youtube": {
-      "videoId": "CGimfXSfcXU",
+      "videoId": "mYxtFGdOlzs",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
     "source": "Watarrka Waterhole Wildlife"
@@ -528,7 +529,7 @@
       "en": "Garden birds, foxes, badgers"
     },
     "youtube": {
-      "videoId": "uxZLLd3JO1s",
+      "videoId": "wKCU3y29y5M",
       "channelId": "UCbk8aByq7psiAKx41MQTnzQ"
     },
     "source": "Scottish Wildlife Garden"
@@ -570,7 +571,8 @@
       "videoId": "o_xQCsN9MpY",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
-    "source": "Northwest Ontario Birds & Wildlife"
+    "source": "Northwest Ontario Birds & Wildlife",
+    "status": "replay"
   },
   {
     "id": "brooks-falls-low",
@@ -2045,7 +2047,7 @@
       "channelId": "UCwAQxsF3Vgf6Vbrfen-Sm7A"
     },
     "source": "Friends of the Redding Eagles",
-    "status": "replay"
+    "status": "offline"
   },
   {
     "id": "swfl-eagles",
@@ -2196,10 +2198,9 @@
     },
     "youtube": {
       "channelId": "UCvSsoMntzP6z5-P0qaYQlDQ",
-      "videoId": "i-Fh20bGp0s"
+      "videoId": "OK11gwVQEAA"
     },
-    "source": "野鳥の巣箱カメラ",
-    "status": "replay"
+    "source": "野鳥の巣箱カメラ"
   },
   {
     "id": "north-devon-garden",
@@ -2295,7 +2296,8 @@
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
       "videoId": "u1ybrkWgp54"
     },
-    "source": "Luka&Animals"
+    "source": "Luka&Animals",
+    "status": "replay"
   },
   {
     "id": "norway-feeder",
