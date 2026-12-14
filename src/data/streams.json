@@ -243,11 +243,10 @@
       "en": "Lions, elephants, giraffes"
     },
     "youtube": {
-      "videoId": "G4cSjSMndPU",
+      "videoId": "pVtvqg-CNHM",
       "channelId": "UCv7WvXfp-l07Z6IuComA36w"
     },
-    "source": "SBC-TV",
-    "status": "replay"
+    "source": "SBC-TV"
   },
   {
     "id": "boteti-river",
@@ -510,7 +509,7 @@
       "en": "Kangaroos, parrots, dingoes"
     },
     "youtube": {
-      "videoId": "mYxtFGdOlzs",
+      "videoId": "0PmuRheacbQ",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
     "source": "Watarrka Waterhole Wildlife"
@@ -529,7 +528,7 @@
       "en": "Garden birds, foxes, badgers"
     },
     "youtube": {
-      "videoId": "wKCU3y29y5M",
+      "videoId": "r5vtvUt0EIU",
       "channelId": "UCbk8aByq7psiAKx41MQTnzQ"
     },
     "source": "Scottish Wildlife Garden"
@@ -568,7 +567,7 @@
       "en": "Raccoons, deer, foxes"
     },
     "youtube": {
-      "videoId": "o_xQCsN9MpY",
+      "videoId": "z7WaulGpz2A",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
     "source": "Northwest Ontario Birds & Wildlife",
@@ -1835,7 +1834,8 @@
       "videoId": "zL68biE6wAs",
       "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ"
     },
-    "source": "Monterey Bay Aquarium"
+    "source": "Monterey Bay Aquarium",
+    "status": "offline"
   },
   {
     "id": "mba-spider-crabs",
@@ -2198,7 +2198,7 @@
     },
     "youtube": {
       "channelId": "UCvSsoMntzP6z5-P0qaYQlDQ",
-      "videoId": "OK11gwVQEAA"
+      "videoId": "uZnAwx-mXog"
     },
     "source": "野鳥の巣箱カメラ"
   },
@@ -2294,7 +2294,7 @@
     },
     "youtube": {
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
-      "videoId": "u1ybrkWgp54"
+      "videoId": "VPDqCDNh4nY"
     },
     "source": "Luka&Animals",
     "status": "replay"
@@ -2314,7 +2314,7 @@
     },
     "youtube": {
       "channelId": "UCe-Yiq2wTFd2oreza9Perjw",
-      "videoId": "g_AP_qyBePI"
+      "videoId": "gjRmkjFo-m4"
     },
     "source": "Nutty Feeder Cam",
     "status": "replay"
