@@ -243,7 +243,7 @@
       "en": "Lions, elephants, giraffes"
     },
     "youtube": {
-      "videoId": "Na7As4E3igk",
+      "videoId": "mq-DN93CE74",
       "channelId": "UCv7WvXfp-l07Z6IuComA36w"
     },
     "source": "SBC-TV"
@@ -509,7 +509,7 @@
       "en": "Kangaroos, parrots, dingoes"
     },
     "youtube": {
-      "videoId": "eS2CxmvtRE4",
+      "videoId": "2vsMb-ThELI",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
     "source": "Watarrka Waterhole Wildlife"
@@ -531,7 +531,8 @@
       "videoId": "34APvvS4YH4",
       "channelId": "UCbk8aByq7psiAKx41MQTnzQ"
     },
-    "source": "Scottish Wildlife Garden"
+    "source": "Scottish Wildlife Garden",
+    "status": "replay"
   },
   {
     "id": "frankenwald-birdhouse",
@@ -570,7 +571,8 @@
       "videoId": "K_HzFWK4x6k",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
-    "source": "Northwest Ontario Birds & Wildlife"
+    "source": "Northwest Ontario Birds & Wildlife",
+    "status": "replay"
   },
   {
     "id": "brooks-falls-low",
@@ -1833,8 +1835,7 @@
       "videoId": "zL68biE6wAs",
       "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ"
     },
-    "source": "Monterey Bay Aquarium",
-    "status": "offline"
+    "source": "Monterey Bay Aquarium"
   },
   {
     "id": "mba-spider-crabs",
@@ -2197,7 +2198,7 @@
     },
     "youtube": {
       "channelId": "UCvSsoMntzP6z5-P0qaYQlDQ",
-      "videoId": "uZnAwx-mXog"
+      "videoId": "qthE8UqEH6U"
     },
     "source": "野鳥の巣箱カメラ",
     "status": "replay"
@@ -2294,10 +2295,9 @@
     },
     "youtube": {
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
-      "videoId": "rylxdTPtkbc"
+      "videoId": "X1LCIs8qP3s"
     },
-    "source": "Luka&Animals",
-    "status": "replay"
+    "source": "Luka&Animals"
   },
   {
     "id": "norway-feeder",
