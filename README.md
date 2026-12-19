@@ -1,5 +1,7 @@
 # WildGlobe 野生地球
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=wildlife-live-cams)
+
 旋轉 3D 地球，點選國家，就能觀看當地正在直播的野生動物與自然頻道。
 Spin a 3D globe, tap a country, and watch live wildlife and nature streams from there.
 
