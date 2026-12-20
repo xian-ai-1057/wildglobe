@@ -567,11 +567,10 @@
       "en": "Raccoons, deer, foxes"
     },
     "youtube": {
-      "videoId": "7ZFHqQdy03c",
+      "videoId": "pXMUltad7ik",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
-    "source": "Northwest Ontario Birds & Wildlife",
-    "status": "replay"
+    "source": "Northwest Ontario Birds & Wildlife"
   },
   {
     "id": "brooks-falls-low",
@@ -2254,10 +2253,11 @@
       "en": "Garden birds, hedgehogs, squirrels"
     },
     "youtube": {
-      "videoId": "zNgVP3er9Hk",
+      "videoId": "BZfA6Hf07wg",
       "channelId": "UCq2IeUZsZIOTM8QjqMezPhg"
     },
-    "source": "Oxford Wildlife Cam"
+    "source": "Oxford Wildlife Cam",
+    "status": "replay"
   },
   {
     "id": "hamilton-feeder",
@@ -2296,7 +2296,8 @@
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
       "videoId": "gkgUsbN7xt8"
     },
-    "source": "Luka&Animals"
+    "source": "Luka&Animals",
+    "status": "replay"
   },
   {
     "id": "norway-feeder",
@@ -2315,7 +2316,8 @@
       "channelId": "UCe-Yiq2wTFd2oreza9Perjw",
       "videoId": "WQN4515NSsk"
     },
-    "source": "Nutty Feeder Cam"
+    "source": "Nutty Feeder Cam",
+    "status": "replay"
   },
   {
     "id": "italy-feeder",
