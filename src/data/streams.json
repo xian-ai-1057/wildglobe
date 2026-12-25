@@ -513,7 +513,8 @@
       "videoId": "NiUlnLskZtY",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
-    "source": "Watarrka Waterhole Wildlife"
+    "source": "Watarrka Waterhole Wildlife",
+    "status": "replay"
   },
   {
     "id": "scottish-wildlife-garden",
@@ -568,11 +569,10 @@
       "en": "Raccoons, deer, foxes"
     },
     "youtube": {
-      "videoId": "2gDuPVqRJIE",
+      "videoId": "SXGvOSu0HI0",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
-    "source": "Northwest Ontario Birds & Wildlife",
-    "status": "replay"
+    "source": "Northwest Ontario Birds & Wildlife"
   },
   {
     "id": "brooks-falls-low",
@@ -2297,7 +2297,8 @@
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
       "videoId": "qZknSLaiNyg"
     },
-    "source": "Luka&Animals"
+    "source": "Luka&Animals",
+    "status": "replay"
   },
   {
     "id": "norway-feeder",
@@ -2316,7 +2317,8 @@
       "channelId": "UCe-Yiq2wTFd2oreza9Perjw",
       "videoId": "KKb12OgfNAs"
     },
-    "source": "Nutty Feeder Cam"
+    "source": "Nutty Feeder Cam",
+    "status": "replay"
   },
   {
     "id": "italy-feeder",
