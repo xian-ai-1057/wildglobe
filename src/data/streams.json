@@ -243,11 +243,10 @@
       "en": "Lions, elephants, giraffes"
     },
     "youtube": {
-      "videoId": "0jozwER4wRo",
+      "videoId": "KuxQs2EUyWM",
       "channelId": "UCv7WvXfp-l07Z6IuComA36w"
     },
-    "source": "SBC-TV",
-    "status": "replay"
+    "source": "SBC-TV"
   },
   {
     "id": "boteti-river",
@@ -510,11 +509,10 @@
       "en": "Kangaroos, parrots, dingoes"
     },
     "youtube": {
-      "videoId": "cWkwBfvKW5k",
+      "videoId": "5j3jHp9mOeE",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
-    "source": "Watarrka Waterhole Wildlife",
-    "status": "replay"
+    "source": "Watarrka Waterhole Wildlife"
   },
   {
     "id": "scottish-wildlife-garden",
@@ -530,7 +528,7 @@
       "en": "Garden birds, foxes, badgers"
     },
     "youtube": {
-      "videoId": "E-nNK8Q7haw",
+      "videoId": "9lb1QOLUvrc",
       "channelId": "UCbk8aByq7psiAKx41MQTnzQ"
     },
     "source": "Scottish Wildlife Garden"
@@ -2201,7 +2199,8 @@
       "channelId": "UCvSsoMntzP6z5-P0qaYQlDQ",
       "videoId": "tXyCNOB6RVI"
     },
-    "source": "野鳥の巣箱カメラ"
+    "source": "野鳥の巣箱カメラ",
+    "status": "replay"
   },
   {
     "id": "north-devon-garden",
@@ -2295,10 +2294,9 @@
     },
     "youtube": {
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
-      "videoId": "qZknSLaiNyg"
+      "videoId": "L3wX-_NSzyo"
     },
-    "source": "Luka&Animals",
-    "status": "replay"
+    "source": "Luka&Animals"
   },
   {
     "id": "norway-feeder",
