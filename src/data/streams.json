@@ -513,7 +513,8 @@
       "videoId": "cWkwBfvKW5k",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
-    "source": "Watarrka Waterhole Wildlife"
+    "source": "Watarrka Waterhole Wildlife",
+    "status": "replay"
   },
   {
     "id": "scottish-wildlife-garden",
@@ -571,7 +572,8 @@
       "videoId": "SXGvOSu0HI0",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
-    "source": "Northwest Ontario Birds & Wildlife"
+    "source": "Northwest Ontario Birds & Wildlife",
+    "status": "replay"
   },
   {
     "id": "brooks-falls-low",
