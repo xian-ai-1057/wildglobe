@@ -243,7 +243,7 @@
       "en": "Lions, elephants, giraffes"
     },
     "youtube": {
-      "videoId": "vOu9kOsjoKY",
+      "videoId": "Mih4skv_pZQ",
       "channelId": "UCv7WvXfp-l07Z6IuComA36w"
     },
     "source": "SBC-TV"
@@ -509,7 +509,7 @@
       "en": "Kangaroos, parrots, dingoes"
     },
     "youtube": {
-      "videoId": "eTr9yhHHXtM",
+      "videoId": "afSnDEjBXWQ",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
     "source": "Watarrka Waterhole Wildlife"
@@ -528,7 +528,7 @@
       "en": "Garden birds, foxes, badgers"
     },
     "youtube": {
-      "videoId": "oDKXypyGnU4",
+      "videoId": "m8Hy3W5go_o",
       "channelId": "UCbk8aByq7psiAKx41MQTnzQ"
     },
     "source": "Scottish Wildlife Garden"
@@ -2119,10 +2119,11 @@
       "en": "Bald eagles"
     },
     "youtube": {
-      "videoId": "kVIfqMTzkfI",
+      "videoId": "qABoLh2llOo",
       "channelId": "UCob_chLKvtrcg8KE-KpQiig"
     },
-    "source": "Great Lakes Bald Eagle Cam"
+    "source": "Great Lakes Bald Eagle Cam",
+    "status": "replay"
   },
   {
     "id": "john-bunker-sands-eagles",
@@ -2199,7 +2200,8 @@
       "channelId": "UCvSsoMntzP6z5-P0qaYQlDQ",
       "videoId": "gktUXYLm0LU"
     },
-    "source": "野鳥の巣箱カメラ"
+    "source": "野鳥の巣箱カメラ",
+    "status": "replay"
   },
   {
     "id": "north-devon-garden",
@@ -2293,10 +2295,9 @@
     },
     "youtube": {
       "channelId": "UCK3s1knJHPvltGJX7KWZrbg",
-      "videoId": "gvrmv9A6PHk"
+      "videoId": "Lz5WG76TuHM"
     },
-    "source": "Luka&Animals",
-    "status": "replay"
+    "source": "Luka&Animals"
   },
   {
     "id": "norway-feeder",
