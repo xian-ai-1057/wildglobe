@@ -509,7 +509,7 @@
       "en": "Kangaroos, parrots, dingoes"
     },
     "youtube": {
-      "videoId": "DS-_D6LMeSE",
+      "videoId": "fF491qaxa6w",
       "channelId": "UCHEnQuiIiNxnzvOWFZReu8g"
     },
     "source": "Watarrka Waterhole Wildlife"
@@ -567,11 +567,10 @@
       "en": "Raccoons, deer, foxes"
     },
     "youtube": {
-      "videoId": "-qvdOInX5Rc",
+      "videoId": "OxkdXFQvefQ",
       "channelId": "UCdzZbM6dNplGbwUHu3oaLCg"
     },
-    "source": "Northwest Ontario Birds & Wildlife",
-    "status": "replay"
+    "source": "Northwest Ontario Birds & Wildlife"
   },
   {
     "id": "brooks-falls-low",
@@ -2255,10 +2254,11 @@
       "en": "Garden birds, hedgehogs, squirrels"
     },
     "youtube": {
-      "videoId": "fptTOiKfmKo",
+      "videoId": "BZfA6Hf07wg",
       "channelId": "UCq2IeUZsZIOTM8QjqMezPhg"
     },
-    "source": "Oxford Wildlife Cam"
+    "source": "Oxford Wildlife Cam",
+    "status": "replay"
   },
   {
     "id": "hamilton-feeder",
@@ -2315,7 +2315,7 @@
     },
     "youtube": {
       "channelId": "UCe-Yiq2wTFd2oreza9Perjw",
-      "videoId": "_N-4TWnnuLc"
+      "videoId": "k4hWzdjvWP8"
     },
     "source": "Nutty Feeder Cam",
     "status": "replay"
